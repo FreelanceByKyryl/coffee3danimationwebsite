@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="Slow dough, cultured butter and a dark golden crust. Something fresh beside your cup. Explore the Bakery menu at FORMA Coffee Studio.">
+  <title>Bakery Menu — FORMA Coffee Studio</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="../../css/menu.css">
+  <script src="../../Javascript/shell.js" defer></script>
+  <script src="../../Javascript/menu.js" defer></script>
+</head>
+<body class="menu-page" style="--menu-accent: #efbc72">
+  <header class="site-header" data-header></header>
+  <main id="main" class="menu-main">
+    <div class="menu-wrap">
+      <nav aria-label="Breadcrumb" class="menu-crumb">
+        <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#menu">Menu</a><span aria-hidden="true">/</span><span aria-current="page">Bakery</span>
+      </nav>
+      <section class="menu-hero" aria-labelledby="category-title">
+        <div class="menu-intro">
+          <h1 id="category-title"><span>Bakery</span><i aria-hidden="true">.</i></h1>
+          <p>Slow dough, cultured butter and a dark golden crust. Something fresh beside your cup.</p>
+          <a class="menu-cta" href="#menu-list">View selection <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="menu-photo">
+          <div class="menu-photo-frame"><img src="../../assets/menu-bakery.webp" alt="Golden laminated croissant with crisp flaky layers" fetchpriority="high" decoding="async"></div>
+          <figcaption><span>Butter croissant</span><span>Cultured butter</span></figcaption>
+        </figure>
+      </section>
+    </div>
+    <section class="menu-list" id="menu-list" aria-labelledby="selection-title">
+      <div class="menu-wrap menu-selection">
+        <div class="menu-section-nav">
+          <h2 id="selection-title">From the oven</h2>
+          <nav class="category-links" aria-label="Menu categories">
+            <a href="../espresso/">Espresso</a>
+            <a href="../milk/">Milk Bar</a>
+            <a href="../filter/">Filter</a>
+            <a href="../cold/">Cold Bar</a>
+            <a href="../bakery/" aria-current="page">Bakery</a>
+          </nav>
+        </div>
+        <div class="menu-rows">
+          <details class="menu-item">
+            <summary>
+              <span class="item-copy"><strong>Butter croissant</strong><span>Cultured butter, laminated dough</span></span>
+              <span class="item-price">€3.50</span><span class="item-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="item-note"><p>A crisp outer shell around an open, buttery crumb. Our favourite pairing is a double espresso. Contains wheat, milk and egg.</p></div>
+          </details>
+          <details class="menu-item">
+            <summary>
+              <span class="item-copy"><strong>Cardamom knot</strong><span>Green cardamom, brown sugar, butter</span></span>
+              <span class="item-price">€4.00</span><span class="item-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="item-note"><p>Braided dough with fragrant cardamom sugar worked through the folds. Finished with a light glaze. Contains wheat, milk and egg.</p></div>
+          </details>
+          <details class="menu-item">
+            <summary>
+              <span class="item-copy"><strong>Pain au chocolat</strong><span>Dark chocolate, butter pastry</span></span>
+              <span class="item-price">€4.00</span><span class="item-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="item-note"><p>Two batons of dark chocolate wrapped in a deeply golden, flaky pastry. Contains wheat, milk, egg and soy.</p></div>
+          </details>
+          <details class="menu-item">
+            <summary>
+              <span class="item-copy"><strong>Almond croissant</strong><span>Almond cream, sliced almonds, pastry</span></span>
+              <span class="item-price">€4.50</span><span class="item-indicator" aria-hidden="true"></span>
+            </summary>
+            <div class="item-note"><p>Twice baked with almond cream until the edges caramelise. A dusting of icing sugar finishes the top. Contains wheat, milk, egg and almonds.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <div class="menu-wrap"><a class="menu-next" href="../espresso/"><span>Next on the menu<strong>Espresso</strong></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12h15M13 5.5l6.5 6.5-6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </main>
+  <footer data-footer></footer>
+</body>
+</html>

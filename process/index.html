@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="Follow a coffee bean through six stages of the FORMA coffee process, from harvest to the final pour.">
+  <title>The Process — FORMA Coffee Studio</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/process/process.css">
+  <script src="../Javascript/shell.js" defer></script>
+  <script src="../Javascript/process/process.js" defer></script>
+</head>
+<body class="process-page">
+  <header class="site-header" data-header></header>
+  <main>
+    <h1 class="process-sr">The coffee process</h1>
+    <div class="process-track">
+      <section class="process-stage" aria-label="Interactive coffee process">
+        <div class="process-inner">
+          <div class="process-copy">
+            <p class="process-kicker"><span></span> THE PROCESS <i>/</i> <b id="process-count">01 — 06</b></p>
+            <div class="process-words" id="process-words" aria-live="polite" aria-atomic="true">
+              <h2 id="process-title">Green <em>bean.</em></h2>
+              <p id="process-description">Inside each ripe coffee cherry sits a pair of seeds. We start here, with the green bean and all the flavour it holds.</p>
+              <dl class="process-reading"><dt id="process-unit">BOTANICAL NAME</dt><dd id="process-value">Coffea arabica</dd></dl>
+            </div>
+          </div>
+          <figure class="process-visual" aria-label="Animated illustration of the current coffee-making stage">
+            <div class="process-scope" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <canvas id="process-canvas" aria-hidden="true"></canvas>
+            <div class="process-figure-label" aria-hidden="true"><span>FIG. <b id="process-fig">01</b></span><span id="process-specimen">THE SEED</span></div>
+          </figure>
+          <nav class="process-controls" aria-label="Process chapters">
+            <div class="process-rail">
+              <button type="button" data-chapter="0" aria-current="step"><small>01</small><span>Origin</span></button>
+              <button type="button" data-chapter="1"><small>02</small><span>Roast</span></button>
+              <button type="button" data-chapter="2"><small>03</small><span>Grind</span></button>
+              <button type="button" data-chapter="3"><small>04</small><span>Extract</span></button>
+              <button type="button" data-chapter="4"><small>05</small><span>Texture</span></button>
+              <button type="button" data-chapter="5"><small>06</small><span>Serve</span></button>
+            </div>
+            <a class="process-menu-link" href="../menu/espresso/">Taste the espresso <span class="process-link-arrow" aria-hidden="true"></span></a>
+          </nav>
+        </div>
+      </section>
+    </div>
+    <noscript><p class="process-noscript">Roasting builds sweetness. Grinding sets the flow of water through the coffee. After extraction, we finish the cup with finely textured milk. <a href="../menu/espresso/">Explore espresso</a></p></noscript>
+  </main>
+  <footer data-footer></footer>
+</body>
+</html>
