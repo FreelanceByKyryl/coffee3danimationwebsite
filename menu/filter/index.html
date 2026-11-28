@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171715">
-  <meta name="description" content="Water, paper, patience. Slow extractions that let each coffee’s origin come through. Explore the Filter menu at FORMA Coffee Studio.">
+  <meta name="theme-color" content="#f5f3ea">
+  <meta name="description" content="Each origin has its own brewer. Choose a floral hand pour, a rounder batch brew, or a carafe to share. Explore the Filter menu at Forma.">
   <title>Filter Menu — FORMA Coffee Studio</title>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../css/styles.css">
@@ -12,38 +12,33 @@
   <script src="../../Javascript/shell.js" defer></script>
   <script src="../../Javascript/menu.js" defer></script>
 </head>
-<body class="menu-page" style="--menu-accent: #c1cc98">
+<body class="menu-page">
   <header class="site-header" data-header></header>
   <main id="main" class="menu-main">
     <div class="menu-wrap">
-      <nav aria-label="Breadcrumb" class="menu-crumb">
-        <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#menu">Menu</a><span aria-hidden="true">/</span><span aria-current="page">Filter</span>
-      </nav>
-      <section class="menu-hero" aria-labelledby="category-title">
-        <div class="menu-intro">
-          <h1 id="category-title"><span>Filter</span><i aria-hidden="true">.</i></h1>
-          <p>Water, paper, patience. Slow extractions that let each coffee’s origin come through.</p>
-          <a class="menu-cta" href="#menu-list">View selection <span aria-hidden="true">↓</span></a>
-        </div>
+      <div class="menu-navigation">
+        <a class="menu-back" href="../../#menu"><svg viewBox="0 0 24 20" width="24" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10H5m6-6-6 6 6 6"/></svg> All menus</a>
+        <nav class="category-links" aria-label="Menu categories">
+          <a href="../espresso/">Espresso</a>
+          <a href="../milk/">Milk Bar</a>
+          <a href="../filter/" aria-current="page">Filter</a>
+          <a href="../cold/">Cold Bar</a>
+          <a href="../bakery/">Bakery</a>
+        </nav>
+      </div>
+      <article class="menu-spread" aria-labelledby="category-title">
+        <header class="menu-intro">
+          <h1 id="category-title">Filter</h1>
+          <p>Each origin has its own brewer. Choose a floral hand pour, a rounder batch brew, or a carafe to share.</p>
+          <a class="menu-cta" href="#menu-list">View selection <svg viewBox="0 0 24 20" width="24" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h15m-6-6 6 6-6 6"/></svg></a>
+        </header>
         <figure class="menu-photo">
-          <div class="menu-photo-frame"><img src="../../assets/menu-filter.webp" alt="Glass pour-over brewer filled with freshly ground coffee" fetchpriority="high" decoding="async"></div>
-          <figcaption><span>Pour-over</span><span>Paper filter</span></figcaption>
+          <div class="menu-photo-frame">
+            <img src="../../assets/menu-filter.webp" alt="A ribbed glass dripper over a coffee carafe by the café window." fetchpriority="high" decoding="async">
+          </div>
+          <figcaption><span>Hand-poured filter</span><span>Paper filtered</span></figcaption>
         </figure>
-      </section>
-    </div>
-    <section class="menu-list" id="menu-list" aria-labelledby="selection-title">
-      <div class="menu-wrap menu-selection">
-        <div class="menu-section-nav">
-          <h2 id="selection-title">On filter</h2>
-          <nav class="category-links" aria-label="Menu categories">
-            <a href="../espresso/">Espresso</a>
-            <a href="../milk/">Milk Bar</a>
-            <a href="../filter/" aria-current="page">Filter</a>
-            <a href="../cold/">Cold Bar</a>
-            <a href="../bakery/">Bakery</a>
-          </nav>
-        </div>
-        <div class="menu-rows">
+        <section class="menu-rows" id="menu-list" aria-label="Filter selection">
           <details class="menu-item">
             <summary>
               <span class="item-copy"><strong>House batch</strong><span>Brazil · Minas Gerais · Natural</span></span>
@@ -72,10 +67,14 @@
             </summary>
             <div class="item-note"><p>A generous carafe brewed through thick paper. Clean notes of orange and milk chocolate, with two cups for sharing.</p></div>
           </details>
-        </div>
-      </div>
-    </section>
-    <div class="menu-wrap"><a class="menu-next" href="../cold/"><span>Next on the menu<strong>Cold Bar</strong></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12h15M13 5.5l6.5 6.5-6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        </section>
+      </article>
+      <a class="menu-next" href="../cold/">
+        <span>Next on the menu</span>
+        <strong>Cold Bar</strong>
+        <svg viewBox="0 0 24 20" width="24" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h15m-6-6 6 6-6 6"/></svg>
+      </a>
+    </div>
   </main>
   <footer data-footer></footer>
 </body>

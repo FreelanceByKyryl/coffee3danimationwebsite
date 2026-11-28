@@ -1,53 +1,29 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" id="top">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#171715">
-  <meta name="description" content="Follow a coffee bean through six stages of the FORMA coffee process, from harvest to the final pour.">
-  <title>The Process — FORMA Coffee Studio</title>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f3ea"><meta name="description" content="The Forma flat white recipe: a double espresso, steamed milk and one continuous pour.">
+  <title>The flat white recipe — Forma</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/styles.css">
-  <link rel="stylesheet" href="../css/process/process.css">
+  <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/process/process.css">
   <script src="../Javascript/shell.js" defer></script>
-  <script src="../Javascript/process/process.js" defer></script>
 </head>
-<body class="process-page">
-  <header class="site-header" data-header></header>
-  <main>
-    <h1 class="process-sr">The coffee process</h1>
-    <div class="process-track">
-      <section class="process-stage" aria-label="Interactive coffee process">
-        <div class="process-inner">
-          <div class="process-copy">
-            <p class="process-kicker"><span></span> THE PROCESS <i>/</i> <b id="process-count">01 — 06</b></p>
-            <div class="process-words" id="process-words" aria-live="polite" aria-atomic="true">
-              <h2 id="process-title">Green <em>bean.</em></h2>
-              <p id="process-description">Inside each ripe coffee cherry sits a pair of seeds. We start here, with the green bean and all the flavour it holds.</p>
-              <dl class="process-reading"><dt id="process-unit">BOTANICAL NAME</dt><dd id="process-value">Coffea arabica</dd></dl>
-            </div>
-          </div>
-          <figure class="process-visual" aria-label="Animated illustration of the current coffee-making stage">
-            <div class="process-scope" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-            <canvas id="process-canvas" aria-hidden="true"></canvas>
-            <div class="process-figure-label" aria-hidden="true"><span>FIG. <b id="process-fig">01</b></span><span id="process-specimen">THE SEED</span></div>
-          </figure>
-          <nav class="process-controls" aria-label="Process chapters">
-            <div class="process-rail">
-              <button type="button" data-chapter="0" aria-current="step"><small>01</small><span>Origin</span></button>
-              <button type="button" data-chapter="1"><small>02</small><span>Roast</span></button>
-              <button type="button" data-chapter="2"><small>03</small><span>Grind</span></button>
-              <button type="button" data-chapter="3"><small>04</small><span>Extract</span></button>
-              <button type="button" data-chapter="4"><small>05</small><span>Texture</span></button>
-              <button type="button" data-chapter="5"><small>06</small><span>Serve</span></button>
-            </div>
-            <a class="process-menu-link" href="../menu/espresso/">Taste the espresso <span class="process-link-arrow" aria-hidden="true"></span></a>
-          </nav>
-        </div>
-      </section>
-    </div>
-    <noscript><p class="process-noscript">Roasting builds sweetness. Grinding sets the flow of water through the coffee. After extraction, we finish the cup with finely textured milk. <a href="../menu/espresso/">Explore espresso</a></p></noscript>
-  </main>
-  <footer data-footer></footer>
-</body>
-</html>
+<body>
+<header class="site-header" data-header></header>
+<main class="recipe">
+  <div class="recipe-intro"><div><p class="recipe-label">House recipe</p><h1>The flat <em>white.</em></h1>
+    <p>A short double espresso with just enough milk for the sweetness of the roast to come through.</p>
+    <a href="../#ritual" class="recipe-link">Brew it with your scroll <span aria-hidden="true">→</span></a>
+  </div><img src="../assets/menu-milk.webp" alt="Milk meeting espresso in a ceramic cup at the Porto bar" width="1254" height="1254"></div>
+  <div class="recipe-method">
+    <header><h2>At the machine</h2><dl><dt>Ground coffee</dt><dd>18 g</dd><dt>Espresso yield</dt><dd>36 g</dd><dt>Milk</dt><dd>About 100 ml</dd></dl></header>
+    <ol>
+      <li><h3>Grind and weigh</h3><p>Grind a fresh dose fine enough for espresso. Distribute the grounds evenly across the basket.</p></li>
+      <li><h3>Press the puck</h3><p>Set the tamper flat and press down evenly. Lock the portafilter into the machine.</p></li>
+      <li><h3>Pull the espresso</h3><p>Place the cup under the spouts and pull a double. Watch the first drops join into amber threads.</p></li>
+      <li><h3>Fold in the milk</h3><p>Steam the milk until glossy. Pour from a little height to mix, lower the spout, then draw a fine line through the foam to finish.</p></li>
+    </ol>
+  </div>
+  <a class="recipe-link" href="../menu/milk/">Explore the milk bar <span aria-hidden="true">→</span></a>
+</main><footer data-footer></footer>
+</body></html>

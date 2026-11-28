@@ -3,78 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#141311">
-  <meta name="description" content="FORMA is an independent coffee studio in Porto. Explore our menu and follow the journey from bean to cup.">
-  <title>FORMA® — Coffee in Motion</title>
+  <meta name="theme-color" content="#f5f3ea">
+  <meta name="description" content="Make a flat white with the scroll of your hand. Then step inside Forma, an independent coffee studio in Porto.">
+  <title>Forma — A flat white, by hand</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/hero-praline-base.webp" as="image">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/process-green.webp" as="image">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/home.css">
   <script src="Javascript/shell.js" defer></script>
+  <script src="Javascript/process/beans.js" defer></script>
+  <script src="Javascript/process/process.js" defer></script>
   <script src="Javascript/home.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip-link" href="#menu">Skip to the coffee menu</a>
 <header class="site-header" data-header></header>
-<main id="main">
-  <section class="hero" aria-label="Coffee in Motion">
-    <div class="hero-inner">
-      <div class="hero-art" role="img" aria-label="A hand-thrown burnt-orange cup of hazelnut praline espresso surrounded by roasted beans and whole and halved hazelnuts">
-        <div class="art-tilt">
-          <div class="shot active-shot" data-shot="0">
-            <img class="shot-image" src="assets/hero-praline-base.webp" width="1254" height="1254" alt="" fetchpriority="high">
-            <img class="bean" src="assets/praline-1.webp" style="--x:27.946%;--y:14.897%;--w:14.821%;--drift:6px;--phase:-0.0s" alt="">
-            <img class="bean" src="assets/praline-2.webp" style="--x:74.152%;--y:10.348%;--w:12.946%;--drift:-9px;--phase:-0.83s" alt="">
-            <img class="bean" src="assets/praline-3.webp" style="--x:85.714%;--y:25.513%;--w:14.821%;--drift:10px;--phase:-1.66s" alt="">
-            <img class="bean" src="assets/praline-4.webp" style="--x:17.009%;--y:31.624%;--w:15.446%;--drift:-5px;--phase:-2.4899999999999998s" alt="">
-            <img class="bean" src="assets/praline-5.webp" style="--x:80.223%;--y:42.284%;--w:10.446%;--drift:8px;--phase:-3.32s" alt="">
-            <img class="bean" src="assets/praline-6.webp" style="--x:12.009%;--y:47.368%;--w:12.589%;--drift:-6px;--phase:-4.1499999999999995s" alt="">
+<main>
+  <section class="ritual" id="ritual" aria-label="Make a flat white with your scroll">
+    <div class="ritual-stage">
+      <div class="ritual-inner">
+        <a class="skip-ritual" href="#menu">Skip to menu <span aria-hidden="true">↓</span></a>
+        <div class="ritual-layout">
+          <div class="ritual-copy">
+            <div class="chapter-label"><span class="chapter-count">01</span><span class="chapter-rule"></span><span class="chapter-name">The green bean</span></div>
+            <h1><span class="title-first">A flat white,</span> <em class="title-last">by hand.</em></h1>
+            <p class="ritual-description">Start with a green coffee bean. A turn of the burrs, a pull of espresso, a little steamed milk. Your scroll makes the cup.</p>
+            <button class="brew-prompt" type="button"><i aria-hidden="true">↓</i><span class="prompt-word">Scroll to brew</span></button>
           </div>
-          <div class="shot" data-shot="1"><img class="shot-image" data-src="assets/hero-milk.webp" alt="" width="1254" height="1254"></div>
-          <div class="shot" data-shot="2"><img class="shot-image" data-src="assets/hero-cold.webp" alt="" width="1254" height="1254"></div>
+          <figure class="workbench" aria-label="Coffee preparation controlled by scrolling">
+            <div class="object-stage">
+              <img class="bean-poster" src="assets/process-green.webp" alt="A green arabica bean with a fine parchment crease" width="635" height="860" fetchpriority="high">
+              <canvas class="brew-canvas" aria-hidden="true"></canvas>
+              <canvas class="beans-canvas" aria-hidden="true"></canvas>
+            </div>
+            <figcaption class="object-note"><span></span><i>Coffea arabica</i></figcaption>
+          </figure>
+        </div>
+        <div class="ritual-bottom">
+          <div class="rail-heading"><span>The brewing ritual</span><span class="rail-amount">01 / 06</span></div>
+          <nav class="chapter-rail" aria-label="Brewing stages">
+            <button aria-current="step" type="button">Bean</button><button type="button">Grind</button><button type="button">Tamp</button><button type="button">Extract</button><button type="button">Milk</button><button type="button">Serve</button>
+          </nav>
         </div>
       </div>
-      <div class="hero-copy">
-        <p class="kicker"><span></span>Independent coffee studio</p>
-        <h1><span>COFFEE</span><em>IN MOTION.</em></h1>
-        <p class="intro">From the first crack to the final pour.<br>Specialty coffee, crafted in Porto.</p>
-        <div class="hero-actions">
-          <a class="pill main-cta" href="#menu">Explore the menu <span class="diagonal-arrow" aria-hidden="true"></span></a>
-          <a class="process-cta" href="process/"><i class="play" aria-hidden="true"></i>The process</a>
-        </div>
-      </div>
-      <div class="study-tag" aria-hidden="true"><i></i><span>Fig. 01</span> <b>/</b> <strong>Hazelnut praline</strong></div>
-      <div class="hero-foot">
-        <a href="#menu" class="scroll-link"><span aria-hidden="true">↓</span> Scroll to explore</a>
-        <div class="slide-control" role="group" aria-label="Coffee studies">
-          <div class="slide-count" aria-hidden="true"><strong>01</strong><span>/</span>03</div>
-          <button class="round-button" type="button" data-prev aria-label="Previous coffee study">←</button>
-          <button class="round-button" type="button" data-next aria-label="Next coffee study">→</button>
-        </div>
-      </div>
-      <p class="sr-only" aria-live="polite" id="slide-status">Study 1 of 3. Hazelnut praline.</p>
+    </div>
+    <noscript><style>.ritual{height:auto}.ritual-stage{position:relative}.brew-prompt,.ritual-bottom{display:none}</style></noscript>
+  </section>
+  <section class="counter" id="menu" aria-labelledby="menu-title" tabindex="-1">
+    <div class="counter-heading">
+      <h2 id="menu-title">At the <em>counter.</em></h2>
+      <p>Espresso, hand brews and a little something from the oven. Pick a menu.</p>
+    </div>
+    <div class="counter-layout">
+      <figure class="counter-photo"><img width="1254" height="1254" src="assets/menu-espresso.webp" alt="Espresso on Portuguese tiles at the coffee counter" loading="lazy"></figure>
+      <nav class="counter-choices" aria-label="Coffee and bakery menus">
+        <a href="menu/espresso/" data-image="espresso"><img src="assets/menu-espresso.webp" loading="lazy" alt=""><div><strong>Espresso</strong><small>Short shots &amp; long blacks</small></div><span aria-hidden="true">↗</span></a>
+        <a href="menu/milk/" data-image="milk"><img src="assets/menu-milk.webp" loading="lazy" alt=""><div><strong>Milk bar</strong><small>Flat whites, cappuccinos &amp; lattes</small></div><span aria-hidden="true">↗</span></a>
+        <a href="menu/filter/" data-image="filter"><img src="assets/menu-filter.webp" loading="lazy" alt=""><div><strong>Filter</strong><small>Hand pours &amp; batch brews</small></div><span aria-hidden="true">↗</span></a>
+        <a href="menu/cold/" data-image="cold"><img src="assets/menu-cold.webp" loading="lazy" alt=""><div><strong>Cold bar</strong><small>Over ice</small></div><span aria-hidden="true">↗</span></a>
+        <a href="menu/bakery/" data-image="bakery"><img src="assets/menu-bakery.webp" loading="lazy" alt=""><div><strong>Bakery</strong><small>Pastries &amp; seasonal bakes</small></div><span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
   </section>
-  <div class="tape" aria-hidden="true"><div class="tape-track"></div></div>
-  <section class="menu-section" id="menu" aria-labelledby="menu-title">
-    <div class="section-top"><div><p class="kicker"><span></span>The collection</p><h2 id="menu-title">ON THE MENU<span>.</span></h2></div>
-      <div class="menu-controls" role="group" aria-label="Browse menu categories"><button class="round-button" data-menu-prev aria-label="Previous menu categories" disabled>←</button><button class="round-button" data-menu-next aria-label="Next menu categories">→</button></div>
-    </div>
-    <div class="menu-strip" tabindex="0" aria-label="Five menu categories">
-      <a class="menu-card" href="menu/espresso/"><div class="menu-photo"><img src="assets/menu-espresso.webp" width="508" height="508" loading="lazy" alt="Espresso in an orange ceramic cup"></div><div class="card-title"><span>01 /</span><h3>Espresso</h3><i class="diagonal-arrow" aria-hidden="true"></i></div></a>
-      <a class="menu-card" href="menu/milk/"><div class="menu-photo"><img src="assets/menu-milk.webp" width="508" height="508" loading="lazy" alt="A rosetta in a cup of steamed milk and espresso"></div><div class="card-title"><span>02 /</span><h3>Milk Bar</h3><i class="diagonal-arrow" aria-hidden="true"></i></div></a>
-      <a class="menu-card" href="menu/filter/"><div class="menu-photo"><img src="assets/menu-filter.webp" width="508" height="508" loading="lazy" alt="Glass pour-over brewer"></div><div class="card-title"><span>03 /</span><h3>Filter</h3><i class="diagonal-arrow" aria-hidden="true"></i></div></a>
-      <a class="menu-card" href="menu/cold/"><div class="menu-photo"><img src="assets/menu-cold.webp" width="508" height="508" loading="lazy" alt="Cold brew over ice"></div><div class="card-title"><span>04 /</span><h3>Cold Bar</h3><i class="diagonal-arrow" aria-hidden="true"></i></div></a>
-      <a class="menu-card" href="menu/bakery/"><div class="menu-photo"><img src="assets/menu-bakery.webp" width="508" height="508" loading="lazy" alt="Golden croissant"></div><div class="card-title"><span>05 /</span><h3>Bakery</h3><i class="diagonal-arrow" aria-hidden="true"></i></div></a>
-    </div>
-  </section>
-  <section class="process-feature" aria-labelledby="feature-title">
-    <div class="feature-wrap">
-      <div><p class="kicker"><span></span>Our process</p><h2 id="feature-title">FROM BEAN<br>TO CUP.</h2><a class="pill" href="process/">Follow the process <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
-      <div class="feature-beans" aria-hidden="true"><img src="assets/process-roasted.webp" alt=""><img src="assets/process-green.webp" alt=""><img src="assets/praline-2.webp" alt=""></div>
-    </div>
-  </section>
+  <aside class="studio-home"><img src="assets/studio-bar.webp" loading="lazy" width="1536" height="1024" alt="Afternoon light inside the Porto coffee bar"><div><h2>A studio<br>in <em>Porto.</em></h2><a href="studio/">Come inside <span aria-hidden="true">→</span></a></div></aside>
 </main>
 <footer data-footer></footer>
 </body>

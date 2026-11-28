@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171715">
-  <meta name="description" content="A little pressure. A lot of character. Our house blend, pulled short and served straight. Explore the Espresso menu at FORMA Coffee Studio.">
+  <meta name="theme-color" content="#f5f3ea">
+  <meta name="description" content="Our house blend brings together chocolatey Brazilian coffee and a sweeter lot from Colombia. Served short, long or with a little milk. Explore the Espresso menu at Forma.">
   <title>Espresso Menu — FORMA Coffee Studio</title>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../css/styles.css">
@@ -12,38 +12,33 @@
   <script src="../../Javascript/shell.js" defer></script>
   <script src="../../Javascript/menu.js" defer></script>
 </head>
-<body class="menu-page" style="--menu-accent: #ff754e">
+<body class="menu-page">
   <header class="site-header" data-header></header>
   <main id="main" class="menu-main">
     <div class="menu-wrap">
-      <nav aria-label="Breadcrumb" class="menu-crumb">
-        <a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#menu">Menu</a><span aria-hidden="true">/</span><span aria-current="page">Espresso</span>
-      </nav>
-      <section class="menu-hero" aria-labelledby="category-title">
-        <div class="menu-intro">
-          <h1 id="category-title"><span>Espresso</span><i aria-hidden="true">.</i></h1>
-          <p>A little pressure. A lot of character. Our house blend, pulled short and served straight.</p>
-          <a class="menu-cta" href="#menu-list">View selection <span aria-hidden="true">↓</span></a>
-        </div>
+      <div class="menu-navigation">
+        <a class="menu-back" href="../../#menu"><svg viewBox="0 0 24 20" width="24" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10H5m6-6-6 6 6 6"/></svg> All menus</a>
+        <nav class="category-links" aria-label="Menu categories">
+          <a href="../espresso/" aria-current="page">Espresso</a>
+          <a href="../milk/">Milk Bar</a>
+          <a href="../filter/">Filter</a>
+          <a href="../cold/">Cold Bar</a>
+          <a href="../bakery/">Bakery</a>
+        </nav>
+      </div>
+      <article class="menu-spread" aria-labelledby="category-title">
+        <header class="menu-intro">
+          <h1 id="category-title">Espresso</h1>
+          <p>Our house blend brings together chocolatey Brazilian coffee and a sweeter lot from Colombia. Served short, long or with a little milk.</p>
+          <a class="menu-cta" href="#menu-list">View selection <svg viewBox="0 0 24 20" width="24" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h15m-6-6 6 6-6 6"/></svg></a>
+        </header>
         <figure class="menu-photo">
-          <div class="menu-photo-frame"><img src="../../assets/menu-espresso.webp" alt="Espresso in a burnt-orange ceramic cup" fetchpriority="high" decoding="async"></div>
-          <figcaption><span>House espresso</span><span>Brazil + Colombia</span></figcaption>
+          <div class="menu-photo-frame">
+            <img src="../../assets/menu-espresso.webp" alt="Espresso in a speckled ceramic cup on blue and white azulejo tiles." fetchpriority="high" decoding="async">
+          </div>
+          <figcaption><span>House espresso</span><span>Brazil &amp; Colombia</span></figcaption>
         </figure>
-      </section>
-    </div>
-    <section class="menu-list" id="menu-list" aria-labelledby="selection-title">
-      <div class="menu-wrap menu-selection">
-        <div class="menu-section-nav">
-          <h2 id="selection-title">At the bar</h2>
-          <nav class="category-links" aria-label="Menu categories">
-            <a href="../espresso/" aria-current="page">Espresso</a>
-            <a href="../milk/">Milk Bar</a>
-            <a href="../filter/">Filter</a>
-            <a href="../cold/">Cold Bar</a>
-            <a href="../bakery/">Bakery</a>
-          </nav>
-        </div>
-        <div class="menu-rows">
+        <section class="menu-rows" id="menu-list" aria-label="Espresso selection">
           <details class="menu-item">
             <summary>
               <span class="item-copy"><strong>Double espresso</strong><span>Cocoa, toasted almond, brown sugar</span></span>
@@ -72,10 +67,14 @@
             </summary>
             <div class="item-note"><p>A short, balanced pour with a thin layer of microfoam. Served warm in a small glass. Contains milk.</p></div>
           </details>
-        </div>
-      </div>
-    </section>
-    <div class="menu-wrap"><a class="menu-next" href="../milk/"><span>Next on the menu<strong>Milk Bar</strong></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12h15M13 5.5l6.5 6.5-6.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        </section>
+      </article>
+      <a class="menu-next" href="../milk/">
+        <span>Next on the menu</span>
+        <strong>Milk Bar</strong>
+        <svg viewBox="0 0 24 20" width="24" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h15m-6-6 6 6-6 6"/></svg>
+      </a>
+    </div>
   </main>
   <footer data-footer></footer>
 </body>
